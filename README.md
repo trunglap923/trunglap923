@@ -65,13 +65,12 @@ under accuracy, latency, cost, and reliability constraints.
 ### 💼 Experience
 
 #### **VinSmart Future**
-*AI Engineer | May 2026 - Present*
+*AI Engineer | May 2026 - Nov 2026*
 
-* Built an **LLM guardrail system** for Jailbreak and Prompt Injection detection; fine-tuned Qwen3Guard with **QLoRA** and developed a hidden-state-based router, improving internal benchmark accuracy by **15.7%** and Jailbreak recall by **6.1%**.
-* Designed an end-to-end **Vietnamese AI Call Analysis system** covering ASR, speaker/role attribution, PII masking, ITN, and structured outputs for downstream analysis.
-* Built an **evaluation framework** across dozens of real-world calls using WER/CER, speaker-aware metrics, P95 latency, RTF, and **accuracy-latency-cost trade-offs**.
-* Designed a **Hybrid PII pipeline** using deterministic rules, evidence-based routing, and selective V-LLM verification.
-* Built **Hybrid ITN and role-classification pipelines** with rule-first processing, V-LLM fallback, batching, validation, and safe degradation.
+* Built an **LLM guardrail** for jailbreak and prompt-injection detection: fine-tuned Qwen3Guard-Gen-0.6B with **LoRA** and added a **hidden-state router** that escalates 29.47% of inputs to the 4B model, raising unsafe-class recall from 84.52% to **90.45%** at the same 5.60% false-positive rate (1,310-sample held-out test set).
+* Developed an end-to-end **Vietnamese sales-call analysis pipeline** (ASR, speaker/role attribution, PII masking, inverse text normalization, structured outputs); benchmarked 6 ASR systems on a manually labeled 13-hour call set by WER, cpWER, DER, RTF, P95 latency and cost.
+* Adapted the pipeline to a text-only **in-house ASR API** via channel separation, VAD segmentation and parallel chunking, reaching **18.91% WER** at 3.3× the speed of ElevenLabs Scribe v2.
+* Built rule-first **PII-masking and ITN modules** with selective in-house LLM fallback for ambiguous cases, achieving zero PII leakage on the pilot set and **86.16% exact-match ITN accuracy** on recoverable cases.
 
 #### **Viettel Telecom**
 *Backend Developer | May 2025 - Aug 2025*
